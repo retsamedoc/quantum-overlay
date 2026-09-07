@@ -13,6 +13,7 @@
 	<use>
 		<flag name="agent">Install the Cursor Agent CLI (dev-util/cursor-agent)</flag>
 		<flag name="egl">Use EGL for smooth rendering on high refresh rate monitors</flag>
+		<flag name="kerberos">Install the optional Node kerberos addon for GSSAPI/AD authentication</flag>
 		<flag name="wayland">Run in wayland mode under wayland sessions, xwayland otherwise. This flag doesn't affect x11 sessions.</flag>
 	</use>
 	<upstream>

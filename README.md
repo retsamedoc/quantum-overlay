@@ -2,9 +2,20 @@
 
 Personal Gentoo ebuild repository (`profiles/repo_name`: **quantum**).
 
+Software I want that is missing, outdated, or unsupported upstream in `::gentoo` — best-effort, no SLA.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for commit style and packaging notes.
+
 ## Enable
 
-Example `/etc/portage/repos.conf/quantum.conf`:
+With [app-eselect/eselect-repository](https://wiki.gentoo.org/wiki/Eselect/Repository):
+
+```
+eselect repository add quantum git https://github.com/retsamedoc/portage.git
+emaint sync -r quantum
+```
+
+Or write `/etc/portage/repos.conf/quantum.conf` manually:
 
 ```
 [quantum]
@@ -15,7 +26,11 @@ auto-sync = yes
 priority = 50
 ```
 
-Or clone this tree and point `location` at it. Masters: `gentoo` (see `metadata/layout.conf`).
+Masters: `gentoo` (see `metadata/layout.conf`). After cloning or editing ebuilds locally, refresh the cache with:
+
+```
+egencache --repo=quantum --update --update-use-local-desc --update-pkg-desc-index
+```
 
 ## Packages
 
@@ -46,6 +61,10 @@ If distfile fetches return HTTP 403, Cloudflare is blocking the default User-Age
 FETCHCOMMAND='curl -A Mozilla/5.0 -L -o "${DISTDIR}/${FILE}" "${URI}"'
 RESUMECOMMAND='curl -A Mozilla/5.0 -L -C - -o "${DISTDIR}/${FILE}" "${URI}"'
 ```
+
+## Support / scope
+
+This is a **personal** overlay. Packages land here when I want them and `::gentoo` (or upstream) does not support them yet — or ships something too old/masked to use. Expect breakage, delayed bumps, and no guaranteed compatibility matrix. Issues and PRs are welcome; fixes are best-effort.
 
 ## Not in this overlay
 

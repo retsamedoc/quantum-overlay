@@ -1,0 +1,11 @@
+DEFINED_PHASES=install
+DESCRIPTION=Cursor Agent CLI - interact with AI agents from the terminal
+EAPI=8
+HOMEPAGE=https://cursor.com/docs/cli/overview
+KEYWORDS=-* ~amd64 ~arm64
+LICENSE=cursor
+RDEPEND=>=net-libs/nodejs-22 sys-apps/ripgrep
+RESTRICT=bindist mirror strip
+SLOT=0
+SRC_URI=amd64? ( https://downloads.cursor.com/lab/2026.09.02-c22c1a3/linux/x64/agent-cli-package.tar.gz -> cursor-agent-2026.09.02-x64.tar.gz ) arm64? ( https://downloads.cursor.com/lab/2026.09.02-c22c1a3/linux/arm64/agent-cli-package.tar.gz -> cursor-agent-2026.09.02-arm64.tar.gz )
+_md5_=3a0ca6dce854dfdcc3fd05e34b31bb9e

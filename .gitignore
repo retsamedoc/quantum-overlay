@@ -8,3 +8,8 @@ __pycache__/
 # Generated Portage cache (regenerate with egencache if desired)
 metadata/md5-cache/
 metadata/pkg_desc_index
+
+# Local distfile cache for manifest generation
+.distfiles/
+
+.portage-tmp/

@@ -22,7 +22,7 @@ Or clone this tree and point `location` at it. Masters: `gentoo` (see `metadata/
 | Package | Notes |
 |---|---|
 | `media-fonts/material-design-icons` | Material Design icon fonts |
-| `media-sound/sonic-pi` | **WIP** — unfinished ebuild skeleton; deferred until an x86_64 build is worked on |
+| `media-sound/sonic-pi` | Sonic Pi 5.0.0 (SuperSonic engine, Qt 6) |
 
 ## Not in this overlay
 

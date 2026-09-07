@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>retsamedoc@digitalactionsproject.org</email>
+		<name>Zach Schimke</name>
+	</maintainer>
+	<longdescription lang="en">
+		Sonic Pi is a code-based music creation and performance tool. Version 5
+		replaces SuperCollider with the SuperSonic audio engine and adds native
+		PipeWire support, Ableton Link Audio, live audio device switching, and
+		a redesigned Qt 6 GUI.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">sonic-pi-net/sonic-pi</remote-id>
+		<bugs-to>https://github.com/sonic-pi-net/sonic-pi/issues</bugs-to>
+	</upstream>
+</pkgmetadata>

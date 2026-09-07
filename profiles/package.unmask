@@ -1,0 +1,6 @@
+# Copyright 2024-2026 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+# Masked for removal in ::gentoo (opinionated, May 2026). Keep available here.
+app-editors/cursor
+dev-util/cursor-agent

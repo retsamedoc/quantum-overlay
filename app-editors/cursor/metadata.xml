@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>retsamedoc@digitalactionsproject.org</email>
+		<name>Zach Schimke</name>
+	</maintainer>
+	<longdescription lang="en">
+		Cursor is an AI-first code editor built on VS Code. This package installs
+		the official Linux .deb contents under /opt/cursor. Optional USE=agent
+		pulls in the separate Cursor Agent CLI (dev-util/cursor-agent).
+	</longdescription>
+	<use>
+		<flag name="agent">Install the Cursor Agent CLI (dev-util/cursor-agent)</flag>
+		<flag name="egl">Use EGL for smooth rendering on high refresh rate monitors</flag>
+		<flag name="wayland">Run in wayland mode under wayland sessions, xwayland otherwise. This flag doesn't affect x11 sessions.</flag>
+	</use>
+	<upstream>
+		<bugs-to>https://forum.cursor.com/</bugs-to>
+	</upstream>
+</pkgmetadata>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>retsamedoc@digitalactionsproject.org</email>
+		<name>Zach Schimke</name>
+	</maintainer>
+	<longdescription lang="en">
+		Cursor Agent CLI (the `agent` / `cursor-agent` command from
+		https://cursor.com/install). Installs under /opt/cursor-agent and uses
+		system Node.js and ripgrep.
+	</longdescription>
+	<upstream>
+		<bugs-to>https://forum.cursor.com/</bugs-to>
+	</upstream>
+</pkgmetadata>

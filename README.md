@@ -11,7 +11,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for commit style and packaging notes.
 With [app-eselect/eselect-repository](https://wiki.gentoo.org/wiki/Eselect/Repository):
 
 ```
-eselect repository add quantum git https://github.com/retsamedoc/portage.git
+eselect repository add quantum git https://github.com/retsamedoc/quantum-overlay.git
 emaint sync -r quantum
 ```
 
@@ -21,7 +21,7 @@ Or write `/etc/portage/repos.conf/quantum.conf` manually:
 [quantum]
 location = /var/db/repos/quantum
 sync-type = git
-sync-uri = https://github.com/retsamedoc/portage.git
+sync-uri = https://github.com/retsamedoc/quantum-overlay.git
 auto-sync = yes
 priority = 50
 ```

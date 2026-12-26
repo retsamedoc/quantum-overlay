@@ -4,7 +4,7 @@
 EAPI=8
 
 # Version string embedded in upstream download path (see cursor.com/install).
-MY_PV="${PV}-c22c1a3"
+MY_PV="${PV}-045d656"
 
 DESCRIPTION="Cursor Agent CLI - interact with AI agents from the terminal"
 HOMEPAGE="https://cursor.com/docs/cli/overview"

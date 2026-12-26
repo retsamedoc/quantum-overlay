@@ -3,15 +3,13 @@
 
 EAPI=8
 
-CHROMIUM_LANGS="af am ar bg bn ca cs da de el en-GB es es-419 et fa fi fil fr gu he
-	hi hr hu id it ja kn ko lt lv ml mr ms nb nl pl pt-BR pt-PT ro ru sk sl sr
-	sv sw ta te th tr uk ur vi zh-CN zh-TW"
+CHROMIUM_LANGS="de en-GB es es-419 fr hu it ja ko nl pt-BR pt-PT ru sv tr zh-CN zh-TW"
 
 inherit chromium-2 desktop pax-utils unpacker xdg optfeature shell-completion
 
 # curl -sL "https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=latest" | jq -r '.commitSha'
-BUILD_ID="dd066f332fcea7382764400fde902f61920648d5"
-DESCRIPTION="Cursor App - AI-first coding environment"
+BUILD_ID="5bc9968f8fd296fb222e9752a5194c9ae05aa76c"
+DESCRIPTION="Grok Build (Cursor) - AI-first coding environment"
 HOMEPAGE="https://cursor.com/"
 SRC_URI="
 	amd64? (
@@ -101,12 +99,22 @@ src_install() {
 		fi
 	fi
 
+	# Official wrappers look only in ~/.local/bin; prefer the Portage CLI.
+	local wrapper
+	for wrapper in cursor grok-build; do
+		if [[ -f ${CURSOR_HOME}/bin/${wrapper} ]]; then
+			sed -i 's|~/.local/bin/cursor-agent|cursor-agent|g' \
+				"${CURSOR_HOME}/bin/${wrapper}" || die
+		fi
+	done
+
 	dodir /opt/cursor
 	cp -ar "${CURSOR_HOME}/." "${D}/opt/cursor/" || die
 
 	fperms 4711 /opt/cursor/chrome-sandbox
 	pax-mark m /opt/cursor/cursor
 	dosym ../cursor/bin/cursor /opt/bin/cursor
+	dosym ../cursor/bin/grok-build /opt/bin/grok-build
 
 	local EXEC_EXTRA_FLAGS=()
 	if use wayland; then
@@ -134,9 +142,16 @@ src_install() {
 	insinto /usr/share/mime/packages
 	doins usr/share/mime/packages/cursor-workspace.xml
 
+	insinto /usr/share/metainfo
+	newins usr/share/appdata/cursor.appdata.xml cursor.metainfo.xml
+
 	newbashcomp usr/share/bash-completion/completions/cursor cursor
+	newbashcomp usr/share/bash-completion/completions/grok-build grok-build
 	if [[ -f usr/share/zsh/vendor-completions/_cursor ]]; then
 		newzshcomp usr/share/zsh/vendor-completions/_cursor _cursor
+	fi
+	if [[ -f usr/share/zsh/vendor-completions/_grok-build ]]; then
+		newzshcomp usr/share/zsh/vendor-completions/_grok-build _grok-build
 	fi
 }
 

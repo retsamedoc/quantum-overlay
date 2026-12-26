@@ -8,7 +8,8 @@
 	<longdescription lang="en">
 		Cursor Agent CLI (the `agent` / `cursor-agent` command from
 		https://cursor.com/install). Installs under /opt/cursor-agent and uses
-		system Node.js and ripgrep.
+		system Node.js and ripgrep. The Grok Build TUI (`grok`) is a separate
+		product and is not provided by this package.
 	</longdescription>
 	<upstream>
 		<bugs-to>https://forum.cursor.com/</bugs-to>

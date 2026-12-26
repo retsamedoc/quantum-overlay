@@ -36,17 +36,21 @@ egencache --repo=quantum --update --update-use-local-desc --update-pkg-desc-inde
 
 | Package | Notes |
 |---|---|
-| `app-editors/cursor` | Cursor 3.19.13 desktop (official `.deb`, `/opt/cursor`); `USE=agent` pulls CLI |
-| `dev-util/cursor-agent` | Cursor Agent CLI (`agent` / `cursor-agent` from [cursor.com/install](https://cursor.com/install)) |
+| `app-editors/cursor` | Grok Build desktop 3.36.4 (official `.deb`, `/opt/cursor`); `USE=agent` pulls CLI |
+| `dev-util/cursor-agent` | Cursor Agent CLI 2026.12.23 (`agent` / `cursor-agent` from [cursor.com/install](https://cursor.com/install)) |
 | `media-fonts/material-design-icons` | Material Design icon fonts |
 | `media-sound/sonic-pi` | Sonic Pi 5.0.0 (SuperSonic engine, Qt 6) |
 
-## Cursor notes
+## Cursor / Grok Build notes
 
-`::gentoo` still carries outdated, masked `app-editors/cursor` / `dev-util/cursor-agent`. This overlay unmasks them via `profiles/package.unmask` and ships current releases.
+Cursor was renamed **Grok Build** in November 2026. Linux packages, download hosts, settings folders, and these Portage atoms still use the Cursor names. The desktop menu entry is Grok Build; the package installs both `cursor` and `grok-build`.
+
+`::gentoo` treecleaned `app-editors/cursor` and `dev-util/cursor-agent` in June 2026 and later dropped `licenses/cursor`. This overlay ships current releases and `licenses/cursor`.
+
+The Grok Build TUI (`grok`) is a separate terminal product and is not packaged here. This overlay still ships the Cursor Agent CLI that [cursor.com/install](https://cursor.com/install) publishes.
 
 ```
-# Accept the Cursor EULA (license from ::gentoo)
+# Accept the Cursor EULA (license from this overlay)
 echo 'app-editors/cursor cursor' >> /etc/portage/package.license
 echo 'dev-util/cursor-agent cursor' >> /etc/portage/package.license
 

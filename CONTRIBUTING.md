@@ -46,10 +46,10 @@ Omit scope for repo-wide changes.
 
 ```bash
 git commit -m "$(cat <<'EOF'
-feat(cursor): replace gentoo masked builds with 3.19.13
+feat(cursor): bump desktop package to 3.36.4
 
-::gentoo still ships stale 2.6.x and has masked the atoms for removal.
-Keep desktop plus optional Agent CLI in this overlay.
+Keep the official .deb install under /opt/cursor, including the
+grok-build launcher added with the Grok Build rename.
 
 EOF
 )"
@@ -58,10 +58,10 @@ EOF
 ### Examples
 
 ```
-feat(cursor): replace gentoo masked builds with 3.19.13
+feat(cursor): bump desktop package to 3.36.4
 fix(sonic-pi): link system qscintilla for the Qt 6 GUI
-chore(profiles): unmask cursor atoms masked in gentoo
-docs: document cursor license accept and fetch User-Agent
+chore(profiles): drop unmask for cursor atoms removed from gentoo
+docs: document overlay cursor license and fetch User-Agent
 ```
 
 Avoid:

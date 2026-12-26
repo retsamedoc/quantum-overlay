@@ -6,8 +6,9 @@
 		<name>Zach Schimke</name>
 	</maintainer>
 	<longdescription lang="en">
-		Cursor is an AI-first code editor built on VS Code. This package installs
-		the official Linux .deb contents under /opt/cursor. Optional USE=agent
+		Grok Build (formerly Cursor) is an AI-first code editor built on VS Code.
+		This package installs the official Linux .deb contents under /opt/cursor
+		and exposes the cursor and grok-build launchers. Optional USE=agent
 		pulls in the separate Cursor Agent CLI (dev-util/cursor-agent).
 	</longdescription>
 	<use>

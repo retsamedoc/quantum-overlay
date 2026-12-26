@@ -188,7 +188,7 @@ RESTRICT="test"
 RDEPEND="
 	dev-lang/ruby
 	dev-libs/openssl:=
-	dev-qt/qtbase:6[concurrent,gui,network,opengl,printsupport,widgets,xml]
+	dev-qt/qtbase:6[concurrent,gui,network,opengl,widgets,xml]
 	dev-qt/qtsvg:6
 	media-libs/alsa-lib
 	media-libs/aubio

@@ -39,7 +39,7 @@ egencache --repo=quantum --update --update-use-local-desc --update-pkg-desc-inde
 | `app-editors/cursor` | Grok Build desktop 3.36.4 (official `.deb`, `/opt/cursor`); `USE=agent` pulls CLI |
 | `dev-util/cursor-agent` | Cursor Agent CLI 2026.12.23 (`agent` / `cursor-agent` from [cursor.com/install](https://cursor.com/install)) |
 | `media-fonts/material-design-icons` | Material Design icon fonts |
-| `media-sound/sonic-pi` | Sonic Pi 5.0.0 (SuperSonic engine, Qt 6) |
+| `media-sound/sonic-pi` | Sonic Pi 5.1.0 (SuperSonic + Clockwork, Qt 6) |
 
 ## Cursor / Grok Build notes
 

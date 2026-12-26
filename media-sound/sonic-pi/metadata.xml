@@ -7,9 +7,9 @@
 	</maintainer>
 	<longdescription lang="en">
 		Sonic Pi is a code-based music creation and performance tool. Version 5
-		replaces SuperCollider with the SuperSonic audio engine and adds native
+		runs the SuperSonic engine on the Clockwork audio core, with native
 		PipeWire support, Ableton Link Audio, live audio device switching, and
-		a redesigned Qt 6 GUI.
+		a Qt 6 GUI.
 	</longdescription>
 	<upstream>
 		<remote-id type="github">sonic-pi-net/sonic-pi</remote-id>
